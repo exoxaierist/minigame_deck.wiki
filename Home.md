@@ -1,1 +1,1 @@
-Welcome to the minigame_deck wiki!
+미니게임 2팀 시스템 위키
