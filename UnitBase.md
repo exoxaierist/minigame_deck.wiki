@@ -1,4 +1,4 @@
-# 유닛 짤때 주의사항 !!!
+__# 유닛 짤때 주의사항 !!!
 
 1.
 
@@ -10,7 +10,7 @@
 
 `` if( !matchMove || turnCount <= 0 ) return; ``
 
-* UnitSample의 Attack()이나 UnitBase의 Move()를 참고하셈 *
+_UnitSample의 Attack()이나 UnitBase의 Move()를 참고하셈_
 
 
 2.
