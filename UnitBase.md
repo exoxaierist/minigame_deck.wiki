@@ -18,6 +18,10 @@ _UnitSample의 Attack()이나 UnitBase의 Move()를 참고하셈_
 Awake를 사용한다면 base.Awake()를 불러줘야 정상작동함 !
 
 
+3.
+UnitBase의 ResetUnit()에 구현해야 상점시작/끝날때 리셋됨
+
+
 ***
 # 상속받은 요소들
 ### GridObject로부터 상속
