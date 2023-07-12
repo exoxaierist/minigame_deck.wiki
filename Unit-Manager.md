@@ -42,6 +42,9 @@ AddToP2Units
 ResetAllUnits
 > 모든 유닛 hp, 및 상태 초기화(미구현 상태)
 
+ReviveUnits
+> 인수로 UnitBase의 리스트로 받아서 해당 Unit들의 Hp의 컴포넌트를 찾아 초기화 해주는 함수
+
 CheckP1Win
 > p1 이겼는지 확인, p2유닛 죽을때마다 발동, 인수값은 UnitBase
 
