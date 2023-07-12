@@ -75,5 +75,8 @@ GetMyIndex
 GetMyUnitCount
 > 유닛의 주변에 있는 아군, 적군의 수 리스트(P1AllyCountPerUnit, P1EnemyCountPerUnit 등)를 반환하는 함수, 인수값은 유닛의 index와 유닛의 소유자 Player
 
+GetRandomDeadAlly
+> 죽은 랜덤한 아군을 반환해주는 함수, 단 그 위치에 적군이 있을 경우는 제외, 인수값은 유닛의 소유자 Player, return 값은 UnitBase
+
 singletoneCheck
 > UnitManager가 싱글톤인지 체크한 후 중복된다면 해당 컴포넌트를 삭제하는 함수
